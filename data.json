@@ -1,5 +1,506 @@
 {
-    "updated_at": "2026-12-17 13:36:00",
-    "total_count": 0,
-    "stocks": []
+    "updated_at": "2026-12-18 13:14:15",
+    "total_count": 50,
+    "stocks": [
+        {
+            "code": "7765",
+            "name": "CHT SECURITY CO LTD",
+            "close": 516.0,
+            "change_pct": 1.78,
+            "volume": 14254,
+            "entry_price": 516.0,
+            "exit_price": 445.0,
+            "has_warning": false
+        },
+        {
+            "code": "3570",
+            "name": "OTSUKA INFORMATION TECHNOLOGY C",
+            "close": 186.5,
+            "change_pct": -0.53,
+            "volume": 274,
+            "entry_price": 186.5,
+            "exit_price": 174.0,
+            "has_warning": false
+        },
+        {
+            "code": "4105",
+            "name": "TTY BIOPHARM COMPANY LIMITED",
+            "close": 88.69999694824219,
+            "change_pct": -0.45,
+            "volume": 1073,
+            "entry_price": 88.69999694824219,
+            "exit_price": 86.30000305175781,
+            "has_warning": false
+        },
+        {
+            "code": "1477",
+            "name": "MAKALOT INDUSTRIAL CO",
+            "close": 300.0,
+            "change_pct": 0.84,
+            "volume": 2598,
+            "entry_price": 300.0,
+            "exit_price": 262.5,
+            "has_warning": false
+        },
+        {
+            "code": "2548",
+            "name": "HUAKU DEVELOPMENT CO. LTD.",
+            "close": 106.5,
+            "change_pct": 5.45,
+            "volume": 13364,
+            "entry_price": 106.5,
+            "exit_price": 98.0,
+            "has_warning": false
+        },
+        {
+            "code": "4155",
+            "name": "OK BIOTECH CO LTD",
+            "close": 18.799999237060547,
+            "change_pct": 1.35,
+            "volume": 1623,
+            "entry_price": 18.799999237060547,
+            "exit_price": 16.399999618530273,
+            "has_warning": false
+        },
+        {
+            "code": "3609",
+            "name": "HEP TECH CO. LTD.",
+            "close": 37.20000076293945,
+            "change_pct": -4.25,
+            "volume": 572,
+            "entry_price": 37.20000076293945,
+            "exit_price": 35.79999923706055,
+            "has_warning": false
+        },
+        {
+            "code": "4916",
+            "name": "PARPRO CORPORATION",
+            "close": 115.5,
+            "change_pct": 3.12,
+            "volume": 41511,
+            "entry_price": 115.5,
+            "exit_price": 100.0,
+            "has_warning": false
+        },
+        {
+            "code": "2254",
+            "name": "COPLUS INC",
+            "close": 132.5,
+            "change_pct": 1.15,
+            "volume": 2591,
+            "entry_price": 132.5,
+            "exit_price": 127.0,
+            "has_warning": false
+        },
+        {
+            "code": "6245",
+            "name": "LANNER ELECTRONICS INC",
+            "close": 140.0,
+            "change_pct": 9.38,
+            "volume": 5989,
+            "entry_price": 140.0,
+            "exit_price": 112.0,
+            "has_warning": false
+        },
+        {
+            "code": "3051",
+            "name": "OPTIMAX TECHNOLOGY CORPORATION",
+            "close": 28.5,
+            "change_pct": 5.17,
+            "volume": 5557,
+            "entry_price": 28.5,
+            "exit_price": 23.799999237060547,
+            "has_warning": false
+        },
+        {
+            "code": "3029",
+            "name": "ZERO ONE TECHNOLOGY",
+            "close": 161.5,
+            "change_pct": 1.25,
+            "volume": 19158,
+            "entry_price": 161.5,
+            "exit_price": 140.0,
+            "has_warning": false
+        },
+        {
+            "code": "6614",
+            "name": "INTERNATIONAL INTEGRATED SYSTEM",
+            "close": 78.0999984741211,
+            "change_pct": -4.29,
+            "volume": 41729,
+            "entry_price": 78.0999984741211,
+            "exit_price": 67.5,
+            "has_warning": false
+        },
+        {
+            "code": "6418",
+            "name": "Y-S ELECTRONIC CO LTD",
+            "close": 41.70000076293945,
+            "change_pct": -0.83,
+            "volume": 3205,
+            "entry_price": 41.70000076293945,
+            "exit_price": 38.650001525878906,
+            "has_warning": false
+        },
+        {
+            "code": "6874",
+            "name": "M POWER",
+            "close": 85.5,
+            "change_pct": -2.73,
+            "volume": 1757,
+            "entry_price": 85.5,
+            "exit_price": 80.5999984741211,
+            "has_warning": false
+        },
+        {
+            "code": "4533",
+            "name": "SHIEH YIH MACHINERY INDUSTRY CO",
+            "close": 34.0,
+            "change_pct": 6.42,
+            "volume": 14610,
+            "entry_price": 34.0,
+            "exit_price": 27.899999618530273,
+            "has_warning": false
+        },
+        {
+            "code": "6609",
+            "name": "TAIWAN TAKISAWA TECHNOLOGY CO",
+            "close": 45.0,
+            "change_pct": 9.89,
+            "volume": 2370,
+            "entry_price": 45.0,
+            "exit_price": 34.099998474121094,
+            "has_warning": false
+        },
+        {
+            "code": "6590",
+            "name": "PROVISION INFORMATION CO LTD",
+            "close": 204.0,
+            "change_pct": 9.09,
+            "volume": 462,
+            "entry_price": 204.0,
+            "exit_price": 157.5,
+            "has_warning": false
+        },
+        {
+            "code": "6108",
+            "name": "APCB INC",
+            "close": 48.04999923706055,
+            "change_pct": 0.1,
+            "volume": 761,
+            "entry_price": 48.04999923706055,
+            "exit_price": 48.0,
+            "has_warning": false
+        },
+        {
+            "code": "5490",
+            "name": "XAC AUTOMATION CORPN",
+            "close": 50.5,
+            "change_pct": 4.34,
+            "volume": 4547,
+            "entry_price": 50.5,
+            "exit_price": 38.099998474121094,
+            "has_warning": false
+        },
+        {
+            "code": "8234",
+            "name": "NEXCOM INTERNATIONAL CO",
+            "close": 78.4000015258789,
+            "change_pct": 9.96,
+            "volume": 8577,
+            "entry_price": 78.4000015258789,
+            "exit_price": 61.29999923706055,
+            "has_warning": false
+        },
+        {
+            "code": "6146",
+            "name": "SPORTON INTERNATIONAL INC",
+            "close": 206.5,
+            "change_pct": 2.74,
+            "volume": 337,
+            "entry_price": 206.5,
+            "exit_price": 190.0,
+            "has_warning": false
+        },
+        {
+            "code": "3147",
+            "name": "JETWELL COMPUTER CO",
+            "close": 396.5,
+            "change_pct": 9.99,
+            "volume": 5131,
+            "entry_price": 396.5,
+            "exit_price": 305.0,
+            "has_warning": false
+        },
+        {
+            "code": "4198",
+            "name": "S&S HEALTHCARE HOLDING LTD",
+            "close": 84.19999694824219,
+            "change_pct": 9.92,
+            "volume": 238,
+            "entry_price": 84.19999694824219,
+            "exit_price": 67.4000015258789,
+            "has_warning": false
+        },
+        {
+            "code": "4577",
+            "name": "Ofuna",
+            "close": 106.0,
+            "change_pct": 9.5,
+            "volume": 2039,
+            "entry_price": 106.0,
+            "exit_price": 86.5999984741211,
+            "has_warning": false
+        },
+        {
+            "code": "6697",
+            "name": "INFORMATION TECHNOLOGY TOTAL SE",
+            "close": 67.5999984741211,
+            "change_pct": -3.57,
+            "volume": 10639,
+            "entry_price": 67.5999984741211,
+            "exit_price": 63.5,
+            "has_warning": false
+        },
+        {
+            "code": "8272",
+            "name": "Changing",
+            "close": 166.0,
+            "change_pct": 9.93,
+            "volume": 977,
+            "entry_price": 166.0,
+            "exit_price": 135.0,
+            "has_warning": false
+        },
+        {
+            "code": "5403",
+            "name": "DIMERCO DATA SYSTEM CORP.",
+            "close": 101.0,
+            "change_pct": 9.66,
+            "volume": 1614,
+            "entry_price": 101.0,
+            "exit_price": 89.0,
+            "has_warning": false
+        },
+        {
+            "code": "7767",
+            "name": "HPI",
+            "close": 92.9000015258789,
+            "change_pct": -7.1,
+            "volume": 13296,
+            "entry_price": 92.9000015258789,
+            "exit_price": 84.5999984741211,
+            "has_warning": false
+        },
+        {
+            "code": "7823",
+            "name": "CYCRAFT TECHNOLOGY CORPORATION",
+            "close": 100.0,
+            "change_pct": 7.41,
+            "volume": 1687,
+            "entry_price": 100.0,
+            "exit_price": 84.80000305175781,
+            "has_warning": false
+        },
+        {
+            "code": "6416",
+            "name": "CASWELL INC",
+            "close": 159.5,
+            "change_pct": 2.57,
+            "volume": 12900,
+            "entry_price": 159.5,
+            "exit_price": 135.5,
+            "has_warning": false
+        },
+        {
+            "code": "2207",
+            "name": "HOTAI MOTOR CO",
+            "close": 557.0,
+            "change_pct": 0.36,
+            "volume": 690,
+            "entry_price": 557.0,
+            "exit_price": 526.0,
+            "has_warning": false
+        },
+        {
+            "code": "3661",
+            "name": "ALCHIP TECHNOLOGIES LIMITD",
+            "close": 4585.0,
+            "change_pct": 2.34,
+            "volume": 4987,
+            "entry_price": 4585.0,
+            "exit_price": 3810.0,
+            "has_warning": false
+        },
+        {
+            "code": "7819",
+            "name": "Systex Fintech",
+            "close": 45.349998474121094,
+            "change_pct": 9.94,
+            "volume": 345,
+            "entry_price": 45.349998474121094,
+            "exit_price": 36.5,
+            "has_warning": false
+        },
+        {
+            "code": "6670",
+            "name": "FUSHENG PRECISION CO LTD",
+            "close": 292.0,
+            "change_pct": 1.39,
+            "volume": 607,
+            "entry_price": 292.0,
+            "exit_price": 274.5,
+            "has_warning": false
+        },
+        {
+            "code": "8415",
+            "name": "BRIGHTON-BEST INTERNATION (TAIW",
+            "close": 52.20000076293945,
+            "change_pct": -2.61,
+            "volume": 3563,
+            "entry_price": 52.20000076293945,
+            "exit_price": 49.900001525878906,
+            "has_warning": false
+        },
+        {
+            "code": "2849",
+            "name": "EN TIE COMMERCIAL BANK",
+            "close": 19.950000762939453,
+            "change_pct": 5.0,
+            "volume": 4738,
+            "entry_price": 19.950000762939453,
+            "exit_price": 16.950000762939453,
+            "has_warning": false
+        },
+        {
+            "code": "6922",
+            "name": "Neousys",
+            "close": 247.0,
+            "change_pct": 5.56,
+            "volume": 797,
+            "entry_price": 247.0,
+            "exit_price": 196.5,
+            "has_warning": false
+        },
+        {
+            "code": "4571",
+            "name": "KHGEARS INTERNATIONAL LTD",
+            "close": 201.0,
+            "change_pct": 9.84,
+            "volume": 3018,
+            "entry_price": 201.0,
+            "exit_price": 159.5,
+            "has_warning": false
+        },
+        {
+            "code": "6263",
+            "name": "PLANET TECHNOLOGY CORPORATION",
+            "close": 180.5,
+            "change_pct": 2.56,
+            "volume": 3076,
+            "entry_price": 180.5,
+            "exit_price": 161.0,
+            "has_warning": false
+        },
+        {
+            "code": "2471",
+            "name": "ARES INTERNATIONAL (TAIWAN)",
+            "close": 95.19999694824219,
+            "change_pct": -4.03,
+            "volume": 27030,
+            "entry_price": 95.19999694824219,
+            "exit_price": 93.19999694824219,
+            "has_warning": false
+        },
+        {
+            "code": "2395",
+            "name": "ADVANTECH CO LTD",
+            "close": 776.0,
+            "change_pct": 9.92,
+            "volume": 10305,
+            "entry_price": 776.0,
+            "exit_price": 628.0,
+            "has_warning": false
+        },
+        {
+            "code": "4576",
+            "name": "HIWIN MIKROSYSTEM CORP",
+            "close": 288.0,
+            "change_pct": 9.92,
+            "volume": 7070,
+            "entry_price": 288.0,
+            "exit_price": 201.0,
+            "has_warning": false
+        },
+        {
+            "code": "1591",
+            "name": "INMAX HOLDING CO LTD",
+            "close": 53.29999923706055,
+            "change_pct": 3.09,
+            "volume": 1921,
+            "entry_price": 53.29999923706055,
+            "exit_price": 42.400001525878906,
+            "has_warning": false
+        },
+        {
+            "code": "6561",
+            "name": "CHIEF TELECOM INC",
+            "close": 373.5,
+            "change_pct": 5.06,
+            "volume": 393,
+            "entry_price": 373.5,
+            "exit_price": 340.5,
+            "has_warning": false
+        },
+        {
+            "code": "4744",
+            "name": "CVC TECHNOLOGIES INC",
+            "close": 31.950000762939453,
+            "change_pct": 6.32,
+            "volume": 902,
+            "entry_price": 31.950000762939453,
+            "exit_price": 28.25,
+            "has_warning": false
+        },
+        {
+            "code": "4526",
+            "name": "TONG-TAI MACHINE TOOL CO",
+            "close": 40.150001525878906,
+            "change_pct": 10.0,
+            "volume": 4263,
+            "entry_price": 40.150001525878906,
+            "exit_price": 30.149999618530273,
+            "has_warning": false
+        },
+        {
+            "code": "5258",
+            "name": "CASTLES TECH CO LTD",
+            "close": 56.900001525878906,
+            "change_pct": 9.85,
+            "volume": 4341,
+            "entry_price": 56.900001525878906,
+            "exit_price": 43.45000076293945,
+            "has_warning": false
+        },
+        {
+            "code": "6241",
+            "name": "AMIGO TECHNOLOGY INC.",
+            "close": 27.5,
+            "change_pct": 8.27,
+            "volume": 1607,
+            "entry_price": 27.5,
+            "exit_price": 21.75,
+            "has_warning": false
+        },
+        {
+            "code": "7717",
+            "name": "LIGHTEL CORPORATION",
+            "close": 765.0,
+            "change_pct": -1.92,
+            "volume": 412,
+            "entry_price": 765.0,
+            "exit_price": 682.0,
+            "has_warning": false
+        }
+    ]
 }
