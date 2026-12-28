@@ -1,35 +1,15 @@
 {
-    "updated_at": "2026-12-25 14:14:09",
+    "updated_at": "2026-12-28 17:11:25",
     "total_count": 42,
     "stocks": [
         {
-            "code": "4174",
-            "name": "OBI PHARMA INC",
-            "close": 160.0,
-            "change_pct": 9.97,
-            "volume": 5830,
-            "entry_price": 160.0,
-            "exit_price": 120.5,
-            "has_warning": false
-        },
-        {
-            "code": "6922",
-            "name": "Neousys",
-            "close": 266.0,
-            "change_pct": 9.92,
-            "volume": 2175,
-            "entry_price": 266.0,
-            "exit_price": 228.0,
-            "has_warning": false
-        },
-        {
-            "code": "6183",
-            "name": "TRADE-VAN INFORMATION",
-            "close": 119.0,
-            "change_pct": -7.03,
-            "volume": 4311,
-            "entry_price": 119.0,
-            "exit_price": 114.0,
+            "code": "6470",
+            "name": "U-MEDIA COMMUNICATION INC",
+            "close": 53.5,
+            "change_pct": 9.86,
+            "volume": 994,
+            "entry_price": 53.5,
+            "exit_price": 43.70000076293945,
             "has_warning": false
         },
         {
@@ -43,43 +23,13 @@
             "has_warning": false
         },
         {
-            "code": "3596",
-            "name": "ARCADYAN TECHNOLOGY CORPORATION",
-            "close": 208.0,
-            "change_pct": 0.0,
-            "volume": 16621,
-            "entry_price": 208.0,
-            "exit_price": 176.5,
-            "has_warning": false
-        },
-        {
-            "code": "6199",
-            "name": "TIENPIN UNITED ENTERPRISE CO LT",
-            "close": 190.0,
-            "change_pct": 1.33,
-            "volume": 9649,
-            "entry_price": 190.0,
-            "exit_price": 187.0,
-            "has_warning": false
-        },
-        {
-            "code": "7765",
-            "name": "CHT SECURITY CO LTD",
-            "close": 688.0,
-            "change_pct": 1.93,
-            "volume": 13936,
-            "entry_price": 688.0,
-            "exit_price": 574.0,
-            "has_warning": false
-        },
-        {
-            "code": "5388",
-            "name": "SERCOMM CORP",
-            "close": 109.5,
-            "change_pct": 7.35,
-            "volume": 77184,
-            "entry_price": 109.5,
-            "exit_price": 90.0,
+            "code": "4105",
+            "name": "TTY BIOPHARM COMPANY LIMITED",
+            "close": 92.0,
+            "change_pct": 0.11,
+            "volume": 1041,
+            "entry_price": 92.0,
+            "exit_price": 88.0999984741211,
             "has_warning": false
         },
         {
@@ -93,53 +43,13 @@
             "has_warning": false
         },
         {
-            "code": "6263",
-            "name": "PLANET TECHNOLOGY CORPORATION",
-            "close": 208.5,
-            "change_pct": -9.94,
-            "volume": 4346,
-            "entry_price": 208.5,
-            "exit_price": 206.5,
-            "has_warning": false
-        },
-        {
-            "code": "2504",
-            "name": "GOLDSUN BUILDING MATERIALS CO L",
-            "close": 33.5,
-            "change_pct": 1.52,
-            "volume": 1895,
-            "entry_price": 33.5,
-            "exit_price": 32.29999923706055,
-            "has_warning": false
-        },
-        {
-            "code": "7823",
-            "name": "CYCRAFT TECHNOLOGY CORPORATION",
-            "close": 146.0,
+            "code": "4198",
+            "name": "S&S HEALTHCARE HOLDING LTD",
+            "close": 118.0,
             "change_pct": 9.77,
-            "volume": 375,
-            "entry_price": 146.0,
-            "exit_price": 121.0,
-            "has_warning": false
-        },
-        {
-            "code": "8234",
-            "name": "NEXCOM INTERNATIONAL CO",
-            "close": 83.0,
-            "change_pct": 4.93,
-            "volume": 16273,
-            "entry_price": 83.0,
-            "exit_price": 77.5999984741211,
-            "has_warning": false
-        },
-        {
-            "code": "6782",
-            "name": "VISCO VISION INC",
-            "close": 361.0,
-            "change_pct": 0.56,
-            "volume": 556,
-            "entry_price": 361.0,
-            "exit_price": 336.0,
+            "volume": 307,
+            "entry_price": 118.0,
+            "exit_price": 96.4000015258789,
             "has_warning": false
         },
         {
@@ -153,23 +63,243 @@
             "has_warning": false
         },
         {
-            "code": "6470",
-            "name": "U-MEDIA COMMUNICATION INC",
-            "close": 53.5,
-            "change_pct": 9.86,
-            "volume": 994,
-            "entry_price": 53.5,
-            "exit_price": 43.70000076293945,
+            "code": "6214",
+            "name": "SYSTEX CORPORATION",
+            "close": 235.5,
+            "change_pct": 0.21,
+            "volume": 7884,
+            "entry_price": 235.5,
+            "exit_price": 204.0,
             "has_warning": false
         },
         {
-            "code": "7714",
-            "name": "UFTC",
-            "close": 245.0,
-            "change_pct": -9.93,
-            "volume": 4409,
-            "entry_price": 245.0,
-            "exit_price": 234.0,
+            "code": "8272",
+            "name": "Changing",
+            "close": 221.5,
+            "change_pct": 0.45,
+            "volume": 1329,
+            "entry_price": 221.5,
+            "exit_price": 186.5,
+            "has_warning": false
+        },
+        {
+            "code": "4106",
+            "name": "WELLELL INC",
+            "close": 25.899999618530273,
+            "change_pct": 4.23,
+            "volume": 533,
+            "entry_price": 25.899999618530273,
+            "exit_price": 24.649999618530273,
+            "has_warning": false
+        },
+        {
+            "code": "3158",
+            "name": "SysJust",
+            "close": 101.0,
+            "change_pct": 9.66,
+            "volume": 314,
+            "entry_price": 101.0,
+            "exit_price": 89.80000305175781,
+            "has_warning": false
+        },
+        {
+            "code": "5353",
+            "name": "TAILYN TECHNOLOGIES INC",
+            "close": 34.79999923706055,
+            "change_pct": 9.61,
+            "volume": 5803,
+            "entry_price": 34.79999923706055,
+            "exit_price": 26.350000381469727,
+            "has_warning": false
+        },
+        {
+            "code": "5388",
+            "name": "SERCOMM CORP",
+            "close": 109.5,
+            "change_pct": 7.35,
+            "volume": 77184,
+            "entry_price": 109.5,
+            "exit_price": 90.0,
+            "has_warning": false
+        },
+        {
+            "code": "6170",
+            "name": "WELLDONE COMPANY",
+            "close": 52.900001525878906,
+            "change_pct": 1.73,
+            "volume": 707,
+            "entry_price": 52.900001525878906,
+            "exit_price": 50.599998474121094,
+            "has_warning": false
+        },
+        {
+            "code": "6231",
+            "name": "INSYDE SOFTWARE CORP",
+            "close": 281.0,
+            "change_pct": 0.11,
+            "volume": 3145,
+            "entry_price": 281.0,
+            "exit_price": 253.12216186523438,
+            "has_warning": false
+        },
+        {
+            "code": "7765",
+            "name": "CHT SECURITY CO LTD",
+            "close": 688.0,
+            "change_pct": 1.93,
+            "volume": 13936,
+            "entry_price": 688.0,
+            "exit_price": 574.0,
+            "has_warning": false
+        },
+        {
+            "code": "6416",
+            "name": "CASWELL INC",
+            "close": 177.0,
+            "change_pct": 4.42,
+            "volume": 15774,
+            "entry_price": 177.0,
+            "exit_price": 159.0,
+            "has_warning": false
+        },
+        {
+            "code": "6423",
+            "name": "YIELD MICROELECTRONICS CORP",
+            "close": 115.5,
+            "change_pct": -3.75,
+            "volume": 3191,
+            "entry_price": 115.5,
+            "exit_price": 104.0,
+            "has_warning": false
+        },
+        {
+            "code": "6285",
+            "name": "WNC CORPORATION",
+            "close": 278.5,
+            "change_pct": -1.24,
+            "volume": 43206,
+            "entry_price": 278.5,
+            "exit_price": 268.0,
+            "has_warning": false
+        },
+        {
+            "code": "8234",
+            "name": "NEXCOM INTERNATIONAL CO",
+            "close": 83.0,
+            "change_pct": 4.93,
+            "volume": 16273,
+            "entry_price": 83.0,
+            "exit_price": 77.5999984741211,
+            "has_warning": false
+        },
+        {
+            "code": "2548",
+            "name": "HUAKU DEVELOPMENT CO. LTD.",
+            "close": 117.5,
+            "change_pct": 2.17,
+            "volume": 8202,
+            "entry_price": 117.5,
+            "exit_price": 106.5,
+            "has_warning": false
+        },
+        {
+            "code": "6794",
+            "name": "UNICOCELL BIOMED CO LTD",
+            "close": 84.5,
+            "change_pct": 3.68,
+            "volume": 124,
+            "entry_price": 84.5,
+            "exit_price": 80.19999694824219,
+            "has_warning": false
+        },
+        {
+            "code": "6263",
+            "name": "PLANET TECHNOLOGY CORPORATION",
+            "close": 208.5,
+            "change_pct": -9.94,
+            "volume": 4346,
+            "entry_price": 208.5,
+            "exit_price": 206.5,
+            "has_warning": false
+        },
+        {
+            "code": "4744",
+            "name": "CVC TECHNOLOGIES INC",
+            "close": 33.5,
+            "change_pct": 1.52,
+            "volume": 737,
+            "entry_price": 33.5,
+            "exit_price": 32.75,
+            "has_warning": false
+        },
+        {
+            "code": "2254",
+            "name": "COPLUS INC",
+            "close": 141.0,
+            "change_pct": 2.92,
+            "volume": 3153,
+            "entry_price": 141.0,
+            "exit_price": 135.5,
+            "has_warning": false
+        },
+        {
+            "code": "7547",
+            "name": "INTUMIT",
+            "close": 73.0,
+            "change_pct": -2.14,
+            "volume": 5855,
+            "entry_price": 73.0,
+            "exit_price": 61.0,
+            "has_warning": false
+        },
+        {
+            "code": "4147",
+            "name": "TAIMED BIOLOGICS INC.",
+            "close": 73.0,
+            "change_pct": 0.83,
+            "volume": 4169,
+            "entry_price": 73.0,
+            "exit_price": 63.0,
+            "has_warning": false
+        },
+        {
+            "code": "6183",
+            "name": "TRADE-VAN INFORMATION",
+            "close": 119.0,
+            "change_pct": -7.03,
+            "volume": 4311,
+            "entry_price": 119.0,
+            "exit_price": 114.0,
+            "has_warning": false
+        },
+        {
+            "code": "6199",
+            "name": "TIENPIN UNITED ENTERPRISE CO LT",
+            "close": 190.0,
+            "change_pct": 1.33,
+            "volume": 9649,
+            "entry_price": 190.0,
+            "exit_price": 187.0,
+            "has_warning": false
+        },
+        {
+            "code": "2597",
+            "name": "RUENTEX ENGINEERING & CONST. CO",
+            "close": 202.0,
+            "change_pct": 4.39,
+            "volume": 1038,
+            "entry_price": 202.0,
+            "exit_price": 190.5,
+            "has_warning": false
+        },
+        {
+            "code": "2504",
+            "name": "GOLDSUN BUILDING MATERIALS CO L",
+            "close": 33.5,
+            "change_pct": 1.52,
+            "volume": 1895,
+            "entry_price": 33.5,
+            "exit_price": 32.29999923706055,
             "has_warning": false
         },
         {
@@ -183,6 +313,46 @@
             "has_warning": false
         },
         {
+            "code": "3596",
+            "name": "ARCADYAN TECHNOLOGY CORPORATION",
+            "close": 208.0,
+            "change_pct": 0.0,
+            "volume": 16621,
+            "entry_price": 208.0,
+            "exit_price": 176.5,
+            "has_warning": false
+        },
+        {
+            "code": "7714",
+            "name": "UFTC",
+            "close": 245.0,
+            "change_pct": -9.93,
+            "volume": 4409,
+            "entry_price": 245.0,
+            "exit_price": 234.0,
+            "has_warning": false
+        },
+        {
+            "code": "6922",
+            "name": "Neousys",
+            "close": 266.0,
+            "change_pct": 9.92,
+            "volume": 2175,
+            "entry_price": 266.0,
+            "exit_price": 228.0,
+            "has_warning": false
+        },
+        {
+            "code": "3704",
+            "name": "ZYXEL GROUP CORPORATION",
+            "close": 54.70000076293945,
+            "change_pct": -2.15,
+            "volume": 39367,
+            "entry_price": 54.70000076293945,
+            "exit_price": 51.0,
+            "has_warning": false
+        },
+        {
             "code": "5903",
             "name": "TAIWAN FAMILYMART CO",
             "close": 191.0,
@@ -190,6 +360,16 @@
             "volume": 227,
             "entry_price": 191.0,
             "exit_price": 187.5,
+            "has_warning": false
+        },
+        {
+            "code": "8477",
+            "name": "XXTECHEC CO LTD",
+            "close": 16.549999237060547,
+            "change_pct": 0.3,
+            "volume": 455,
+            "entry_price": 16.549999237060547,
+            "exit_price": 14.699999809265137,
             "has_warning": false
         },
         {
@@ -213,213 +393,33 @@
             "has_warning": false
         },
         {
-            "code": "4198",
-            "name": "S&S HEALTHCARE HOLDING LTD",
-            "close": 118.0,
+            "code": "6782",
+            "name": "VISCO VISION INC",
+            "close": 361.0,
+            "change_pct": 0.56,
+            "volume": 556,
+            "entry_price": 361.0,
+            "exit_price": 336.0,
+            "has_warning": false
+        },
+        {
+            "code": "4174",
+            "name": "OBI PHARMA INC",
+            "close": 160.0,
+            "change_pct": 9.97,
+            "volume": 5830,
+            "entry_price": 160.0,
+            "exit_price": 120.5,
+            "has_warning": false
+        },
+        {
+            "code": "7823",
+            "name": "CYCRAFT TECHNOLOGY CORPORATION",
+            "close": 146.0,
             "change_pct": 9.77,
-            "volume": 307,
-            "entry_price": 118.0,
-            "exit_price": 96.4000015258789,
-            "has_warning": false
-        },
-        {
-            "code": "4105",
-            "name": "TTY BIOPHARM COMPANY LIMITED",
-            "close": 92.0,
-            "change_pct": 0.11,
-            "volume": 1041,
-            "entry_price": 92.0,
-            "exit_price": 88.0999984741211,
-            "has_warning": false
-        },
-        {
-            "code": "6231",
-            "name": "INSYDE SOFTWARE CORP",
-            "close": 281.0,
-            "change_pct": 0.11,
-            "volume": 3145,
-            "entry_price": 281.0,
-            "exit_price": 253.12216186523438,
-            "has_warning": false
-        },
-        {
-            "code": "3704",
-            "name": "ZYXEL GROUP CORPORATION",
-            "close": 54.70000076293945,
-            "change_pct": -2.15,
-            "volume": 39367,
-            "entry_price": 54.70000076293945,
-            "exit_price": 51.0,
-            "has_warning": false
-        },
-        {
-            "code": "8477",
-            "name": "XXTECHEC CO LTD",
-            "close": 16.549999237060547,
-            "change_pct": 0.3,
-            "volume": 455,
-            "entry_price": 16.549999237060547,
-            "exit_price": 14.699999809265137,
-            "has_warning": false
-        },
-        {
-            "code": "4106",
-            "name": "WELLELL INC",
-            "close": 25.899999618530273,
-            "change_pct": 4.23,
-            "volume": 533,
-            "entry_price": 25.899999618530273,
-            "exit_price": 24.649999618530273,
-            "has_warning": false
-        },
-        {
-            "code": "2254",
-            "name": "COPLUS INC",
-            "close": 141.0,
-            "change_pct": 2.92,
-            "volume": 3153,
-            "entry_price": 141.0,
-            "exit_price": 135.5,
-            "has_warning": false
-        },
-        {
-            "code": "2597",
-            "name": "RUENTEX ENGINEERING & CONST. CO",
-            "close": 202.0,
-            "change_pct": 4.39,
-            "volume": 1038,
-            "entry_price": 202.0,
-            "exit_price": 190.5,
-            "has_warning": false
-        },
-        {
-            "code": "5353",
-            "name": "TAILYN TECHNOLOGIES INC",
-            "close": 34.79999923706055,
-            "change_pct": 9.61,
-            "volume": 5803,
-            "entry_price": 34.79999923706055,
-            "exit_price": 26.350000381469727,
-            "has_warning": false
-        },
-        {
-            "code": "6423",
-            "name": "YIELD MICROELECTRONICS CORP",
-            "close": 115.5,
-            "change_pct": -3.75,
-            "volume": 3191,
-            "entry_price": 115.5,
-            "exit_price": 104.0,
-            "has_warning": false
-        },
-        {
-            "code": "7547",
-            "name": "INTUMIT",
-            "close": 73.0,
-            "change_pct": -2.14,
-            "volume": 5855,
-            "entry_price": 73.0,
-            "exit_price": 61.0,
-            "has_warning": false
-        },
-        {
-            "code": "6214",
-            "name": "SYSTEX CORPORATION",
-            "close": 235.5,
-            "change_pct": 0.21,
-            "volume": 7884,
-            "entry_price": 235.5,
-            "exit_price": 204.0,
-            "has_warning": false
-        },
-        {
-            "code": "6285",
-            "name": "WNC CORPORATION",
-            "close": 278.5,
-            "change_pct": -1.24,
-            "volume": 43206,
-            "entry_price": 278.5,
-            "exit_price": 268.0,
-            "has_warning": false
-        },
-        {
-            "code": "4147",
-            "name": "TAIMED BIOLOGICS INC.",
-            "close": 73.0,
-            "change_pct": 0.83,
-            "volume": 4169,
-            "entry_price": 73.0,
-            "exit_price": 63.0,
-            "has_warning": false
-        },
-        {
-            "code": "6794",
-            "name": "UNICOCELL BIOMED CO LTD",
-            "close": 84.5,
-            "change_pct": 3.68,
-            "volume": 124,
-            "entry_price": 84.5,
-            "exit_price": 80.19999694824219,
-            "has_warning": false
-        },
-        {
-            "code": "3158",
-            "name": "SysJust",
-            "close": 101.0,
-            "change_pct": 9.66,
-            "volume": 314,
-            "entry_price": 101.0,
-            "exit_price": 89.80000305175781,
-            "has_warning": false
-        },
-        {
-            "code": "8272",
-            "name": "Changing",
-            "close": 221.5,
-            "change_pct": 0.45,
-            "volume": 1329,
-            "entry_price": 221.5,
-            "exit_price": 186.5,
-            "has_warning": false
-        },
-        {
-            "code": "4744",
-            "name": "CVC TECHNOLOGIES INC",
-            "close": 33.5,
-            "change_pct": 1.52,
-            "volume": 737,
-            "entry_price": 33.5,
-            "exit_price": 32.75,
-            "has_warning": false
-        },
-        {
-            "code": "6170",
-            "name": "WELLDONE COMPANY",
-            "close": 52.900001525878906,
-            "change_pct": 1.73,
-            "volume": 707,
-            "entry_price": 52.900001525878906,
-            "exit_price": 50.599998474121094,
-            "has_warning": false
-        },
-        {
-            "code": "2548",
-            "name": "HUAKU DEVELOPMENT CO. LTD.",
-            "close": 117.5,
-            "change_pct": 2.17,
-            "volume": 8202,
-            "entry_price": 117.5,
-            "exit_price": 106.5,
-            "has_warning": false
-        },
-        {
-            "code": "6416",
-            "name": "CASWELL INC",
-            "close": 177.0,
-            "change_pct": 4.42,
-            "volume": 15774,
-            "entry_price": 177.0,
-            "exit_price": 159.0,
+            "volume": 375,
+            "entry_price": 146.0,
+            "exit_price": 121.0,
             "has_warning": false
         }
     ]
